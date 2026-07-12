@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# AI / Local tools
+.opencode/
+.slim/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data (girdi/çıktı dosyaları — hassas!)
+*.xlsx
+*.csv
+*.db
+*.sqlite3
+logs/
